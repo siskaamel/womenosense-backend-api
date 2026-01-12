@@ -8,7 +8,7 @@ import io
 app = Flask(__name__)
 CORS(app)
 
-model = keras.models.load_model("cnn_dataset_face.h5")
+model = keras.models.load_model("cnn_dataset_face_analyse.h5")
 
 @app.route("/")
 def home():
